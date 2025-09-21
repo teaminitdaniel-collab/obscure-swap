@@ -1,0 +1,14 @@
+name: ObscureSwap
+main: com.hoglin.obscureswap.ObscureSwapPlugin
+version: 1.0.0
+api-version: '1.21'
+authors: [ HoglinFIFA ]
+description: Two-player swap challenge with secret ~30m obscure tasks and a winner screen.
+commands:
+  obscureswap:
+    description: Main command for ObscureSwap mini-game.
+    usage: /<command> <start|stop|task|reload> [playerA] [playerB]
+    permission: obscureswap.use
+permissions:
+  obscureswap.use:
+    default: op

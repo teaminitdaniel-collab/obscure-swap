@@ -1,0 +1,67 @@
+# Seconds between swaps
+swap-interval-seconds: 120
+
+# Lobby / privacy bedrock box (center).
+privacy-box:
+  world: world
+  center-x: 0
+  center-y: 80
+  center-z: 0
+  inner: 7      # internal hollow space (odd numbers recommended)
+  thickness: 1  # bedrock shell thickness
+
+# Where a new match spawns the two players
+spawn-a:
+  world: world
+  x: 100
+  y: 90
+  z: 100
+  yaw: 0
+  pitch: 0
+
+spawn-b:
+  world: world
+  x: -100
+  y: 90
+  z: -100
+  yaw: 180
+  pitch: 0
+
+# Bossbar style/color for countdowns
+bossbar:
+  color: PURPLE
+  style: SEGMENTED_10
+
+# Particle + sound toggle
+fx:
+  swap-particles: true
+  swap-sounds: true
+
+# Enabled tasks
+# (Removed Ring Bell on Hay, End Note on Ice, and Shear Mooshroom per your request)
+
+tasks:
+  EAT_RABBIT_STEW:
+    enabled: true
+  PINK_TERRACOTTA_NETHER_Y100:
+    enabled: true
+  BUILD_SNOW_GOLEM:
+    enabled: true
+  DINNERBONE_CHICKEN:
+    enabled: true
+  DRINK_SLOW_FALLING:
+    enabled: true
+  KILL_GUARDIAN_WITH_BOW:
+    enabled: true
+  RIDE_STRIDER_FUNGUS_STICK:
+    enabled: true
+  PLANT_CHORUS_OVERWORLD:
+    enabled: true
+  DRINK_TURTLE_MASTER:
+    enabled: true
+  BREED_CATS:
+    enabled: true
+  GRINDSTONE_ON_FURNACE:
+    enabled: true
+  HARVEST_HONEYCOMB_CAMPFIRE:
+    enabled: true
